@@ -1,0 +1,74 @@
+*.local.json
+
+# Ignore bundler config.
+/.bundle
+rails*/vendor/bundle
+
+# Ignore all logfiles and tempfiles.
+rails*/log/*
+rails*/tmp/*
+!rails*/log/.keep
+!rails*/tmp/.keep
+
+# Ignore pidfiles, but keep the directory.
+rails*/tmp/pids/*
+!rails*/tmp/pids/
+!rails*/tmp/pids/.keep
+
+# Ignore storage (uploaded files in development and any SQLite databases).
+rails*/storage/*
+!rails*/storage/.keep
+rails*/tmp/storage/*
+!rails*/tmp/storage/
+!rails*/tmp/storage/.keep
+
+# Ignore master key for decrypting credentials and more.
+rails*/config/master.key
+
+# Ignore database files
+rails*/db/*.sqlite3
+rails*/db/*.sqlite3-*
+
+# Ignore public uploads
+rails*/public/uploads
+
+# Ignore assets
+rails*/public/assets
+rails*/app/assets/builds/*
+!rails*/app/assets/builds/.keep
+
+# Ignore node_modules
+rails*/node_modules
+rails*/yarn-error.log
+
+# Ignore precompiled javascript packs
+rails*/public/packs
+rails*/public/packs-test
+
+# Ignore cache files
+rails*/tmp/cache/*
+
+# Ignore byebug history
+.byebug_history
+
+# Ignore IDE files
+.idea
+.vscode
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Ignore RSpec failure tracking
+.rspec_status
+
+# Ignore coverage reports
+coverage/
+
+# Ignore vendor directory at root level
+vendor/
+
+# Ignore temporary files
+*.tmp
+*.bak
+*.orig
